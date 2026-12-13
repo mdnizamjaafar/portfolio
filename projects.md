@@ -43,7 +43,7 @@ project_page: true
       </div>
       <div class="case-actions">
         <a class="button primary" href="https://github.com/mdnizamjaafar/python-project-automated-ex-rate-data-gov" target="_blank" rel="noopener">Explore repository <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="https://github.com/mdnizamjaafar/python-project-automated-ex-rate-data-gov/blob/main/ex_rate_data_gov.py" target="_blank" rel="noopener">View Python source</a>
+        <a class="text-link" href="https://github.com/mdnizamjaafar/python-project-automated-ex-rate-data-gov/blob/master/ex_rate_data_gov.py" target="_blank" rel="noopener">View Python source</a>
       </div>
     </div>
   </article>

@@ -33,7 +33,7 @@ I am a citizen developer and analyst who enjoys turning business challenges into
       <li>Automation</li>
     </ul>
     <div class="project-actions">
-      <a class="project-link project-link-primary" href="https://github.com/mdnizamjaafar/python-project-automated-ex-rate-data-gov/blob/main/ex_rate_data_gov.py">View source</a>
+      <a class="project-link project-link-primary" href="https://github.com/mdnizamjaafar/python-project-automated-ex-rate-data-gov/blob/master/ex_rate_data_gov.py">View source</a>
       <a class="project-link" href="https://github.com/mdnizamjaafar/python-project-automated-ex-rate-data-gov">Repository</a>
       <a class="project-link" href="{{ '/projects/#exchange-rate-automation' | relative_url }}">Project details</a>
     </div>
