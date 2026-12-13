@@ -24,50 +24,18 @@ I am a citizen developer and analyst who enjoys turning business challenges into
 
 <div class="project-grid">
   <article class="project-card">
-    <p class="project-type">Python · Beginner Project</p>
-    <h3>High &amp; Low Number Guessing Game</h3>
-    <p>A command-line number guessing game featuring a randomly selected target, higher-or-lower hints, a maximum number of attempts, replay, and game statistics.</p>
+    <p class="project-type">Python · Automation Project</p>
+    <h3>Automated Exchange Rate Data Gov</h3>
+    <p>A Python project that extracts Malaysian daily exchange-rate data from data.gov.my, normalises it into currency-date rows, and generates CSV outputs that can run on a Windows Task Scheduler.</p>
     <ul class="project-tags">
       <li>Python</li>
-      <li>Input handling</li>
-      <li>Command line</li>
+      <li>API consumption</li>
+      <li>Automation</li>
     </ul>
     <div class="project-actions">
-      <a class="project-link project-link-primary" href="https://github.com/mdnizamjaafar/Python-Mini-Project/blob/main/High%20%26%20Low.py">View source</a>
-      <a class="project-link" href="https://github.com/mdnizamjaafar/Python-Mini-Project">Repository</a>
-      <a class="project-link" href="{{ '/projects/#number-game' | relative_url }}">Project details</a>
-    </div>
-  </article>
-
-  <article class="project-card">
-    <p class="project-type">Excel · Data Analysis</p>
-    <h3>Gym Member Exercise Analysis</h3>
-    <p>An analysis project built around gym member exercise data, with an Excel tracking workbook, source dataset, written findings, and presentation.</p>
-    <ul class="project-tags">
-      <li>Excel</li>
-      <li>Data analysis</li>
-      <li>Reporting</li>
-    </ul>
-    <div class="project-actions">
-      <a class="project-link project-link-primary" href="https://github.com/mdnizamjaafar/excel-project/tree/main/Gym%20Member%20Exercise">View project</a>
-      <a class="project-link" href="https://github.com/mdnizamjaafar/excel-project/blob/main/Gym%20Member%20Exercise/Analysis%20-%20Gym%20Member%20Exercise.pdf">View report</a>
-      <a class="project-link" href="{{ '/projects/#gym-analysis' | relative_url }}">Project details</a>
-    </div>
-  </article>
-
-  <article class="project-card">
-    <p class="project-type">Excel · Data Analysis</p>
-    <h3>Top 98 Healthiest Food</h3>
-    <p>An exploration of a public dataset about healthy foods, with an Excel workbook, source data, and a summary of the analysis.</p>
-    <ul class="project-tags">
-      <li>Excel</li>
-      <li>Data exploration</li>
-      <li>Kaggle dataset</li>
-    </ul>
-    <div class="project-actions">
-      <a class="project-link project-link-primary" href="https://github.com/mdnizamjaafar/excel-project/tree/main/Top%2098%20Healthiest%20Food">View project</a>
-      <a class="project-link" href="https://github.com/mdnizamjaafar/excel-project/blob/main/Top%2098%20Healthiest%20Food/Analysis%20Conclusion%20-%20Top%2098%20Healthiest%20Food.pdf">View report</a>
-      <a class="project-link" href="{{ '/projects/#healthy-food' | relative_url }}">Project details</a>
+      <a class="project-link project-link-primary" href="https://github.com/mdnizamjaafar/python-project-automated-ex-rate-data-gov/blob/main/ex_rate_data_gov.py">View source</a>
+      <a class="project-link" href="https://github.com/mdnizamjaafar/python-project-automated-ex-rate-data-gov">Repository</a>
+      <a class="project-link" href="{{ '/projects/#exchange-rate-automation' | relative_url }}">Project details</a>
     </div>
   </article>
 </div>
