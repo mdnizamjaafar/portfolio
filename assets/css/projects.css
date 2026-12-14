@@ -1,4 +1,4 @@
-.project-hero { position: relative; overflow: hidden; padding: clamp(72px, 12vw, 150px) 0 72px; border-bottom: 1px solid var(--line); }
+.project-hero { position: relative; overflow: hidden; padding: clamp(45px, 12vw, 150px) 0 72px; border-bottom: 1px solid var(--line); }
 .project-hero::after { content: none; position: absolute; z-index: -1; top: -0.5em; right: 2%; color: var(--surface-2); font-family: Georgia, serif; font-size: clamp(18rem, 42vw, 38rem); line-height: 1; }
 .project-hero h1 { max-width: 900px; margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(3.4rem, 9vw, 7.5rem); font-weight: 500; letter-spacing: -.07em; line-height: .94; }
 .project-hero h1 em { color: var(--accent); font-weight: 400; }
@@ -68,7 +68,7 @@
   .case-visual, .case-study-featured .case-visual { min-height: 280px; }
 }
 @media (max-width: 520px) {
-  .project-hero { padding: 64px 0 54px; }
+  .project-hero { padding: 45px 0 54px; }
   .project-hero h1 { font-size: clamp(3rem, 15vw, 5rem); }
   .case-detail-grid { grid-template-columns: 1fr; gap: 14px; }
   .case-visual { min-height: 250px; padding: 17px; }
